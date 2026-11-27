@@ -249,12 +249,11 @@ y te repone el icono.
 
 <br>
 
-En CI corre en `ubuntu-24.04` con clang 18. **Cada push a `main`** construye y publica
-una release automáticamente: el tag es `v1.<run_number>` (siempre creciente), y la release
-incluye `PadrinoStore.exfat`, `update.zip` (imagen) y `update-app.zip` (carpeta).
-
-También podés disparar un build manual desde **Actions → Run workflow** eligiendo
-cualquier rama (útil para hotfix sin tocar `main`).
+En este fork, cada push a `main` ejecuta las pruebas y compila en `ubuntu-24.04`
+con Clang 18. Al terminar, el artefacto **Padrino Store** de la ejecución de
+Actions incluye `PadrinoStore.exfat`, `update.zip` (imagen) y
+`update-app.zip` (carpeta). También podés compilar cualquier rama desde
+**Actions → build → Run workflow**.
 
 </details>
 
